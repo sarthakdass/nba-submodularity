@@ -1,0 +1,1017 @@
+{
+  "data": {
+    "source": "Basketball-Reference.com league pages: _ratings (team W, L, margin), _totals and _per_game (points, games, top-25 scorers), _play-by-play (on-court and on/off +/- per 100 possessions)",
+    "seasons": "2015-16 to 2025-26 for all results; 2014-15 used only as the 'previous season' for lagged measures",
+    "team_seasons": 330,
+    "rotation_team_seasons": 330,
+    "players_per_team": 8,
+    "rotation_minimum_minutes_per_82_games": 500
+  },
+  "method": {
+    "scoring_value": "player's total points for that team",
+    "added_value": "on/off net rating (team margin per 100 possessions on minus off) x minutes/(minutes + 2500)",
+    "why_shrink": "raw on/off is noisy; year-to-year correlation listed below",
+    "onoff_year_to_year_correlation": {
+      "all_pairs": {
+        "pairs": 2069,
+        "r": 0.341
+      },
+      "same_team": {
+        "pairs": 1537,
+        "r": 0.388
+      },
+      "changed_team": {
+        "pairs": 532,
+        "r": 0.163
+      },
+      "both_seasons_2400plus_min": {
+        "pairs": 149,
+        "r": 0.525
+      }
+    }
+  },
+  "measured": {
+    "rank_share_curve": {
+      "rank": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scoring_share": [
+        1.0,
+        0.784,
+        0.645,
+        0.551,
+        0.473,
+        0.403,
+        0.329,
+        0.265
+      ],
+      "scoring_95ci": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.769,
+          0.799
+        ],
+        [
+          0.63,
+          0.661
+        ],
+        [
+          0.537,
+          0.567
+        ],
+        [
+          0.46,
+          0.487
+        ],
+        [
+          0.391,
+          0.416
+        ],
+        [
+          0.319,
+          0.341
+        ],
+        [
+          0.254,
+          0.276
+        ]
+      ],
+      "added_value_share": [
+        1.0,
+        0.671,
+        0.434,
+        0.227,
+        0.014,
+        -0.235,
+        -0.478,
+        -0.828
+      ],
+      "added_value_95ci": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.646,
+          0.695
+        ],
+        [
+          0.408,
+          0.46
+        ],
+        [
+          0.198,
+          0.255
+        ],
+        [
+          -0.018,
+          0.043
+        ],
+        [
+          -0.275,
+          -0.2
+        ],
+        [
+          -0.526,
+          -0.434
+        ],
+        [
+          -0.897,
+          -0.764
+        ]
+      ],
+      "raw_onoff_share_unadjusted": [
+        1.0,
+        0.687,
+        0.449,
+        0.246,
+        0.026,
+        -0.239,
+        -0.506,
+        -0.875
+      ],
+      "gap_scoring_minus_added": [
+        0.0,
+        0.113,
+        0.212,
+        0.324,
+        0.46,
+        0.638,
+        0.808,
+        1.092
+      ],
+      "gap_95ci": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.085,
+          0.142
+        ],
+        [
+          0.182,
+          0.242
+        ],
+        [
+          0.293,
+          0.359
+        ],
+        [
+          0.426,
+          0.494
+        ],
+        [
+          0.6,
+          0.681
+        ],
+        [
+          0.76,
+          0.859
+        ],
+        [
+          1.025,
+          1.166
+        ]
+      ],
+      "mean_added_value_points_per_100": [
+        3.77,
+        2.46,
+        1.61,
+        0.9,
+        0.18,
+        -0.67,
+        -1.45,
+        -2.53
+      ],
+      "mean_points_scored": [
+        1610.0,
+        1235.0,
+        1006.0,
+        854.0,
+        728.0,
+        619.0,
+        504.0,
+        404.0
+      ]
+    },
+    "robustness": {
+      "next_season_share_when_ranked_this_season": [
+        1.0,
+        0.652,
+        0.415,
+        0.27,
+        0.177,
+        -0.029,
+        0.072,
+        -0.141
+      ],
+      "next_season_n_players": [
+        207,
+        191,
+        183,
+        184,
+        167,
+        156,
+        165,
+        149
+      ],
+      "added_value_share_when_ranked_by_scoring": [
+        1.0,
+        0.581,
+        0.38,
+        0.215,
+        0.023,
+        0.059,
+        0.038,
+        -0.065
+      ]
+    },
+    "submodularity_same_star_with_vs_without_costar": {
+      "players_seen_both_ways": 35,
+      "player_seasons": 197,
+      "mean_added_value_alone": 2.0,
+      "mean_added_value_with_costar": 2.64,
+      "difference": 0.64,
+      "difference_95ci": [
+        -0.09,
+        1.46
+      ],
+      "ratio_with_over_alone": 1.319,
+      "ratio_95ci": [
+        0.959,
+        1.979
+      ],
+      "ppg_alone": 25.4,
+      "ppg_with_costar": 25.44
+    },
+    "team_margin_by_number_of_top25_scorers": {
+      "team_seasons_by_star_count": {
+        "0": 113,
+        "1": 163,
+        "2": 54
+      },
+      "note": "2 = two or more top-25 scorers (5 team-seasons had three)",
+      "mean_point_margin": {
+        "0": -2.9,
+        "1": 1.06,
+        "2": 2.79
+      },
+      "gain_first_star": 3.96,
+      "gain_first_star_95ci": [
+        2.85,
+        5.05
+      ],
+      "gain_second_star": 1.73,
+      "gain_second_star_95ci": [
+        0.45,
+        2.99
+      ]
+    },
+    "two_star_teams": {
+      "definition": "team-season with 2+ players in that season's top 25 in points per game (min. games = half the schedule), player assigned to the team he played the most games for",
+      "buckets": [
+        "Losing record",
+        "41-44 wins",
+        "45-49 wins",
+        "50-56 wins",
+        "57+ wins"
+      ],
+      "two_star_counts": [
+        8,
+        8,
+        14,
+        15,
+        9
+      ],
+      "two_star_share": [
+        0.148,
+        0.148,
+        0.259,
+        0.278,
+        0.167
+      ],
+      "all_team_counts": [
+        143,
+        44,
+        59,
+        56,
+        28
+      ],
+      "all_team_share": [
+        0.433,
+        0.133,
+        0.179,
+        0.17,
+        0.085
+      ],
+      "titles_by_number_of_top25_scorers": {
+        "0": {
+          "team_seasons": 113,
+          "titles": 0
+        },
+        "1": {
+          "team_seasons": 163,
+          "titles": 6
+        },
+        "2": {
+          "team_seasons": 54,
+          "titles": 5
+        }
+      },
+      "two_star_champions": [
+        "2015-16 CLE",
+        "2016-17 GSW",
+        "2017-18 GSW",
+        "2019-20 LAL",
+        "2023-24 BOS"
+      ],
+      "teams": [
+        {
+          "season": "2015-16",
+          "team": "CLE",
+          "W": 57,
+          "L": 25,
+          "wins_per_82": 57.0,
+          "bucket": "57+ wins",
+          "stars": "LeBron James + Kyrie Irving",
+          "champion": true
+        },
+        {
+          "season": "2015-16",
+          "team": "GSW",
+          "W": 73,
+          "L": 9,
+          "wins_per_82": 73.0,
+          "bucket": "57+ wins",
+          "stars": "Stephen Curry + Klay Thompson",
+          "champion": false
+        },
+        {
+          "season": "2015-16",
+          "team": "OKC",
+          "W": 55,
+          "L": 27,
+          "wins_per_82": 55.0,
+          "bucket": "50-56 wins",
+          "stars": "Kevin Durant + Russell Westbrook",
+          "champion": false
+        },
+        {
+          "season": "2015-16",
+          "team": "POR",
+          "W": 44,
+          "L": 38,
+          "wins_per_82": 44.0,
+          "bucket": "41-44 wins",
+          "stars": "Damian Lillard + CJ McCollum",
+          "champion": false
+        },
+        {
+          "season": "2015-16",
+          "team": "TOR",
+          "W": 56,
+          "L": 26,
+          "wins_per_82": 56.0,
+          "bucket": "50-56 wins",
+          "stars": "DeMar DeRozan + Kyle Lowry",
+          "champion": false
+        },
+        {
+          "season": "2016-17",
+          "team": "CLE",
+          "W": 51,
+          "L": 31,
+          "wins_per_82": 51.0,
+          "bucket": "50-56 wins",
+          "stars": "LeBron James + Kyrie Irving",
+          "champion": false
+        },
+        {
+          "season": "2016-17",
+          "team": "GSW",
+          "W": 67,
+          "L": 15,
+          "wins_per_82": 67.0,
+          "bucket": "57+ wins",
+          "stars": "Stephen Curry + Kevin Durant + Klay Thompson",
+          "champion": true
+        },
+        {
+          "season": "2016-17",
+          "team": "MIN",
+          "W": 31,
+          "L": 51,
+          "wins_per_82": 31.0,
+          "bucket": "Losing record",
+          "stars": "Karl-Anthony Towns + Andrew Wiggins",
+          "champion": false
+        },
+        {
+          "season": "2016-17",
+          "team": "POR",
+          "W": 41,
+          "L": 41,
+          "wins_per_82": 41.0,
+          "bucket": "41-44 wins",
+          "stars": "Damian Lillard + CJ McCollum",
+          "champion": false
+        },
+        {
+          "season": "2016-17",
+          "team": "TOR",
+          "W": 51,
+          "L": 31,
+          "wins_per_82": 51.0,
+          "bucket": "50-56 wins",
+          "stars": "DeMar DeRozan + Kyle Lowry",
+          "champion": false
+        },
+        {
+          "season": "2016-17",
+          "team": "WAS",
+          "W": 49,
+          "L": 33,
+          "wins_per_82": 49.0,
+          "bucket": "45-49 wins",
+          "stars": "John Wall + Bradley Beal",
+          "champion": false
+        },
+        {
+          "season": "2017-18",
+          "team": "GSW",
+          "W": 58,
+          "L": 24,
+          "wins_per_82": 58.0,
+          "bucket": "57+ wins",
+          "stars": "Stephen Curry + Kevin Durant",
+          "champion": true
+        },
+        {
+          "season": "2017-18",
+          "team": "LAC",
+          "W": 42,
+          "L": 40,
+          "wins_per_82": 42.0,
+          "bucket": "41-44 wins",
+          "stars": "Lou Williams + Blake Griffin",
+          "champion": false
+        },
+        {
+          "season": "2017-18",
+          "team": "MIN",
+          "W": 47,
+          "L": 35,
+          "wins_per_82": 47.0,
+          "bucket": "45-49 wins",
+          "stars": "Jimmy Butler + Karl-Anthony Towns",
+          "champion": false
+        },
+        {
+          "season": "2017-18",
+          "team": "NOP",
+          "W": 48,
+          "L": 34,
+          "wins_per_82": 48.0,
+          "bucket": "45-49 wins",
+          "stars": "Anthony Davis + DeMarcus Cousins",
+          "champion": false
+        },
+        {
+          "season": "2017-18",
+          "team": "OKC",
+          "W": 48,
+          "L": 34,
+          "wins_per_82": 48.0,
+          "bucket": "45-49 wins",
+          "stars": "Russell Westbrook + Paul George",
+          "champion": false
+        },
+        {
+          "season": "2017-18",
+          "team": "POR",
+          "W": 49,
+          "L": 33,
+          "wins_per_82": 49.0,
+          "bucket": "45-49 wins",
+          "stars": "Damian Lillard + CJ McCollum",
+          "champion": false
+        },
+        {
+          "season": "2018-19",
+          "team": "GSW",
+          "W": 57,
+          "L": 25,
+          "wins_per_82": 57.0,
+          "bucket": "57+ wins",
+          "stars": "Stephen Curry + Kevin Durant + Klay Thompson",
+          "champion": false
+        },
+        {
+          "season": "2018-19",
+          "team": "NOP",
+          "W": 33,
+          "L": 49,
+          "wins_per_82": 33.0,
+          "bucket": "Losing record",
+          "stars": "Anthony Davis + Julius Randle + Jrue Holiday",
+          "champion": false
+        },
+        {
+          "season": "2018-19",
+          "team": "OKC",
+          "W": 49,
+          "L": 33,
+          "wins_per_82": 49.0,
+          "bucket": "45-49 wins",
+          "stars": "Paul George + Russell Westbrook",
+          "champion": false
+        },
+        {
+          "season": "2018-19",
+          "team": "SAS",
+          "W": 48,
+          "L": 34,
+          "wins_per_82": 48.0,
+          "bucket": "45-49 wins",
+          "stars": "LaMarcus Aldridge + DeMar DeRozan",
+          "champion": false
+        },
+        {
+          "season": "2019-20",
+          "team": "ATL",
+          "W": 20,
+          "L": 47,
+          "wins_per_82": 24.5,
+          "bucket": "Losing record",
+          "stars": "Trae Young + John Collins",
+          "champion": false
+        },
+        {
+          "season": "2019-20",
+          "team": "HOU",
+          "W": 44,
+          "L": 28,
+          "wins_per_82": 50.1,
+          "bucket": "50-56 wins",
+          "stars": "James Harden + Russell Westbrook",
+          "champion": false
+        },
+        {
+          "season": "2019-20",
+          "team": "LAC",
+          "W": 49,
+          "L": 23,
+          "wins_per_82": 55.8,
+          "bucket": "50-56 wins",
+          "stars": "Kawhi Leonard + Paul George",
+          "champion": false
+        },
+        {
+          "season": "2019-20",
+          "team": "LAL",
+          "W": 52,
+          "L": 19,
+          "wins_per_82": 60.1,
+          "bucket": "57+ wins",
+          "stars": "Anthony Davis + LeBron James",
+          "champion": true
+        },
+        {
+          "season": "2019-20",
+          "team": "MIL",
+          "W": 56,
+          "L": 17,
+          "wins_per_82": 62.9,
+          "bucket": "57+ wins",
+          "stars": "Giannis Antetokounmpo + Khris Middleton",
+          "champion": false
+        },
+        {
+          "season": "2019-20",
+          "team": "POR",
+          "W": 35,
+          "L": 39,
+          "wins_per_82": 38.8,
+          "bucket": "Losing record",
+          "stars": "Damian Lillard + CJ McCollum",
+          "champion": false
+        },
+        {
+          "season": "2020-21",
+          "team": "BOS",
+          "W": 36,
+          "L": 36,
+          "wins_per_82": 41.0,
+          "bucket": "41-44 wins",
+          "stars": "Jayson Tatum + Jaylen Brown",
+          "champion": false
+        },
+        {
+          "season": "2020-21",
+          "team": "BRK",
+          "W": 48,
+          "L": 24,
+          "wins_per_82": 54.7,
+          "bucket": "50-56 wins",
+          "stars": "Kyrie Irving + James Harden",
+          "champion": false
+        },
+        {
+          "season": "2020-21",
+          "team": "LAC",
+          "W": 47,
+          "L": 25,
+          "wins_per_82": 53.5,
+          "bucket": "50-56 wins",
+          "stars": "Kawhi Leonard + Paul George",
+          "champion": false
+        },
+        {
+          "season": "2020-21",
+          "team": "NOP",
+          "W": 31,
+          "L": 41,
+          "wins_per_82": 35.3,
+          "bucket": "Losing record",
+          "stars": "Zion Williamson + Brandon Ingram",
+          "champion": false
+        },
+        {
+          "season": "2021-22",
+          "team": "BOS",
+          "W": 51,
+          "L": 31,
+          "wins_per_82": 51.0,
+          "bucket": "50-56 wins",
+          "stars": "Jayson Tatum + Jaylen Brown",
+          "champion": false
+        },
+        {
+          "season": "2021-22",
+          "team": "BRK",
+          "W": 44,
+          "L": 38,
+          "wins_per_82": 44.0,
+          "bucket": "41-44 wins",
+          "stars": "Kevin Durant + James Harden",
+          "champion": false
+        },
+        {
+          "season": "2021-22",
+          "team": "CHI",
+          "W": 46,
+          "L": 36,
+          "wins_per_82": 46.0,
+          "bucket": "45-49 wins",
+          "stars": "DeMar DeRozan + Zach LaVine",
+          "champion": false
+        },
+        {
+          "season": "2021-22",
+          "team": "MIN",
+          "W": 46,
+          "L": 36,
+          "wins_per_82": 46.0,
+          "bucket": "45-49 wins",
+          "stars": "Karl-Anthony Towns + Anthony Edwards",
+          "champion": false
+        },
+        {
+          "season": "2022-23",
+          "team": "BOS",
+          "W": 57,
+          "L": 25,
+          "wins_per_82": 57.0,
+          "bucket": "57+ wins",
+          "stars": "Jayson Tatum + Jaylen Brown",
+          "champion": false
+        },
+        {
+          "season": "2022-23",
+          "team": "BRK",
+          "W": 45,
+          "L": 37,
+          "wins_per_82": 45.0,
+          "bucket": "45-49 wins",
+          "stars": "Kevin Durant + Kyrie Irving",
+          "champion": false
+        },
+        {
+          "season": "2022-23",
+          "team": "CHI",
+          "W": 40,
+          "L": 42,
+          "wins_per_82": 40.0,
+          "bucket": "Losing record",
+          "stars": "Zach LaVine + DeMar DeRozan",
+          "champion": false
+        },
+        {
+          "season": "2022-23",
+          "team": "LAL",
+          "W": 43,
+          "L": 39,
+          "wins_per_82": 43.0,
+          "bucket": "41-44 wins",
+          "stars": "LeBron James + Anthony Davis",
+          "champion": false
+        },
+        {
+          "season": "2023-24",
+          "team": "BOS",
+          "W": 64,
+          "L": 18,
+          "wins_per_82": 64.0,
+          "bucket": "57+ wins",
+          "stars": "Jayson Tatum + Jaylen Brown",
+          "champion": true
+        },
+        {
+          "season": "2023-24",
+          "team": "DAL",
+          "W": 50,
+          "L": 32,
+          "wins_per_82": 50.0,
+          "bucket": "50-56 wins",
+          "stars": "Luka Don\u010di\u0107 + Kyrie Irving",
+          "champion": false
+        },
+        {
+          "season": "2023-24",
+          "team": "LAL",
+          "W": 47,
+          "L": 35,
+          "wins_per_82": 47.0,
+          "bucket": "45-49 wins",
+          "stars": "LeBron James + Anthony Davis",
+          "champion": false
+        },
+        {
+          "season": "2023-24",
+          "team": "MIL",
+          "W": 49,
+          "L": 33,
+          "wins_per_82": 49.0,
+          "bucket": "45-49 wins",
+          "stars": "Giannis Antetokounmpo + Damian Lillard",
+          "champion": false
+        },
+        {
+          "season": "2023-24",
+          "team": "NYK",
+          "W": 50,
+          "L": 32,
+          "wins_per_82": 50.0,
+          "bucket": "50-56 wins",
+          "stars": "Jalen Brunson + Julius Randle",
+          "champion": false
+        },
+        {
+          "season": "2023-24",
+          "team": "PHO",
+          "W": 49,
+          "L": 33,
+          "wins_per_82": 49.0,
+          "bucket": "45-49 wins",
+          "stars": "Kevin Durant + Devin Booker",
+          "champion": false
+        },
+        {
+          "season": "2024-25",
+          "team": "LAL",
+          "W": 50,
+          "L": 32,
+          "wins_per_82": 50.0,
+          "bucket": "50-56 wins",
+          "stars": "Luka Don\u010di\u0107 + Anthony Davis + LeBron James",
+          "champion": false
+        },
+        {
+          "season": "2024-25",
+          "team": "MIL",
+          "W": 48,
+          "L": 34,
+          "wins_per_82": 48.0,
+          "bucket": "45-49 wins",
+          "stars": "Giannis Antetokounmpo + Damian Lillard",
+          "champion": false
+        },
+        {
+          "season": "2024-25",
+          "team": "NYK",
+          "W": 51,
+          "L": 31,
+          "wins_per_82": 51.0,
+          "bucket": "50-56 wins",
+          "stars": "Jalen Brunson + Karl-Anthony Towns",
+          "champion": false
+        },
+        {
+          "season": "2024-25",
+          "team": "ORL",
+          "W": 41,
+          "L": 41,
+          "wins_per_82": 41.0,
+          "bucket": "41-44 wins",
+          "stars": "Paolo Banchero + Franz Wagner",
+          "champion": false
+        },
+        {
+          "season": "2024-25",
+          "team": "PHO",
+          "W": 36,
+          "L": 46,
+          "wins_per_82": 36.0,
+          "bucket": "Losing record",
+          "stars": "Kevin Durant + Devin Booker",
+          "champion": false
+        },
+        {
+          "season": "2025-26",
+          "team": "DEN",
+          "W": 54,
+          "L": 28,
+          "wins_per_82": 54.0,
+          "bucket": "50-56 wins",
+          "stars": "Nikola Joki\u0107 + Jamal Murray",
+          "champion": false
+        },
+        {
+          "season": "2025-26",
+          "team": "LAC",
+          "W": 42,
+          "L": 40,
+          "wins_per_82": 42.0,
+          "bucket": "41-44 wins",
+          "stars": "Kawhi Leonard + James Harden",
+          "champion": false
+        },
+        {
+          "season": "2025-26",
+          "team": "LAL",
+          "W": 53,
+          "L": 29,
+          "wins_per_82": 53.0,
+          "bucket": "50-56 wins",
+          "stars": "Luka Don\u010di\u0107 + Austin Reaves",
+          "champion": false
+        },
+        {
+          "season": "2025-26",
+          "team": "UTA",
+          "W": 22,
+          "L": 60,
+          "wins_per_82": 22.0,
+          "bucket": "Losing record",
+          "stars": "Lauri Markkanen + Keyonte George",
+          "champion": false
+        }
+      ]
+    }
+  },
+  "estimated": {
+    "geometric_fits": {
+      "scoring_ranks_2_to_8": {
+        "r": 0.825,
+        "r_95ci": [
+          0.819,
+          0.83
+        ],
+        "ceiling_1_over_1_minus_r": 5.71,
+        "ceiling_95ci": [
+          5.54,
+          5.89
+        ],
+        "r_squared_geometric": 0.981,
+        "straight_line_drop_per_rank": 0.118,
+        "r_squared_straight_line": 0.772,
+        "successive_ratios_observed": [
+          0.784,
+          0.823,
+          0.855,
+          0.859,
+          0.851,
+          0.817,
+          0.803
+        ]
+      },
+      "scoring_ranks_2_to_4": {
+        "r": 0.81,
+        "r_95ci": [
+          0.801,
+          0.818
+        ],
+        "ceiling_1_over_1_minus_r": 5.25,
+        "ceiling_95ci": [
+          5.03,
+          5.49
+        ],
+        "r_squared_geometric": 0.956,
+        "straight_line_drop_per_rank": 0.162,
+        "r_squared_straight_line": 0.807,
+        "successive_ratios_observed": [
+          0.784,
+          0.823,
+          0.855,
+          0.859,
+          0.851,
+          0.817,
+          0.803
+        ]
+      },
+      "added_value_ranks_2_to_8": {
+        "r": 0.525,
+        "r_95ci": [
+          0.51,
+          0.538
+        ],
+        "ceiling_1_over_1_minus_r": 2.1,
+        "ceiling_95ci": [
+          2.04,
+          2.17
+        ],
+        "r_squared_geometric": 0.344,
+        "straight_line_drop_per_rank": 0.254,
+        "r_squared_straight_line": 0.99,
+        "successive_ratios_observed": [
+          0.671,
+          0.647,
+          0.524,
+          0.061,
+          null,
+          null,
+          null
+        ]
+      },
+      "added_value_ranks_2_to_4": {
+        "r": 0.644,
+        "r_95ci": [
+          0.624,
+          0.664
+        ],
+        "ceiling_1_over_1_minus_r": 2.81,
+        "ceiling_95ci": [
+          2.66,
+          2.97
+        ],
+        "r_squared_geometric": 0.973,
+        "straight_line_drop_per_rank": 0.27,
+        "r_squared_straight_line": 0.943,
+        "successive_ratios_observed": [
+          0.671,
+          0.647,
+          0.524,
+          0.061,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "team_second_star_over_first_star": {
+      "r_second_over_first": 0.437,
+      "r_95ci": [
+        0.102,
+        0.905
+      ],
+      "implied_ceiling_if_geometric": 1.78,
+      "implied_ceiling_95ci": [
+        1.11,
+        10.55
+      ]
+    },
+    "submodularity_teammate_quality_fixed_effects": {
+      "player_seasons": 2643,
+      "players": 551,
+      "slope": 0.096,
+      "slope_95ci": [
+        -0.023,
+        0.221
+      ],
+      "teammate_quality_sd": 0.88,
+      "effect_of_1sd_better_teammates": 0.09,
+      "reading": "negative slope = adds less on better teams (submodular); positive = adds more (complementary)"
+    },
+    "submodularity_new_arrivals": {
+      "player_seasons": 554,
+      "coef_destination_prev_margin": -0.011,
+      "coef_95ci": [
+        -0.049,
+        0.026
+      ],
+      "coef_own_prev_value": 0.156
+    },
+    "note": "r and the ceiling 1/(1-r) are model estimates fitted to the measured curves (the ceiling is in units of the best player's value); the team ratio and the two regression slopes are also model-based"
+  }
+}
